@@ -122,7 +122,7 @@
         "url": "https://t.me/lumix_dev"
       },
       {
-        "icon": "robot_2",
+        "icon": "contact_support",
         "url": "https://t.me/lumix_support_bot"
       },
       {
@@ -145,7 +145,13 @@
       {
         "icon": "book_2",
         "label": "Все репозитории",
-        "url": "",
+        "url": "https://github.com/querr-dev?tab=repositories",
+        "style": "tonal"
+      },
+      {
+        "icon": "link",
+        "label": "English",
+        "url": "https://github.com/querr-dev/querr-dev/blob/main/README.en.md",
         "style": "tonal"
       }
     ]
